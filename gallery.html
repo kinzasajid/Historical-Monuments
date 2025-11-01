@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Gallery | World Monuments (64)</title>
+
+  <!-- Bootstrap + FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+
+  <style>
+/* ==== Root Colors ==== */
+:root {
+  --brand: #7B3F00;
+  --accent: #d1a541;
+  --bg1: #fbf8f3;
+  --bg2: #f5efe6;
+}
+
+/* ==== Reset ==== */
+* {
+  box-sizing: border-box;
+}
+
+/* ==== Body ==== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg1) 0%, var(--bg2) 100%);
+  color: #2b2620;
+}
+
+/* ==== Navbar ==== */
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid #e0c89e;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 22px;
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.navbar-brand img {
+  border-radius: 10px;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+.navbar .nav-link {
+  color: var(--brand);
+  font-weight: 500;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.navbar .nav-link:hover,
+.nav-link.active {
+  color: var(--accent);
+}
+
+/* ==== Hero Section ==== */
+.hero {
+  text-align: center;
+  background: #f7e6c4;
+  padding: 80px 20px;
+  
+}
+
+.hero h1 {
+  color: var(--brand);
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  color: #5a4230;
+  font-size: 16px;
+}
+
+/* ==== Section Headings ==== */
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  color: var(--brand);
+  margin-top: 50px;
+  margin-bottom: 10px;
+}
+
+.section-sub {
+  text-align: center;
+  color: #6b6352;
+  margin-bottom: 30px;
+}
+
+/* ==== Gallery Grid ==== */
+.container.grid-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e9e3d7;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+/* ==== Overlay (Hover Text) ==== */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h5 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.overlay p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* ==== Caption (Optional text below images) ==== */
+.caption {
+  text-align: center;
+  padding: 8px 0;
+  font-size: 13px;
+  color: #3c352d;
+}
+
+/* ==== Responsive (Mobile view) ==== */
+@media (max-width: 600px) {
+  .hero {
+    padding: 60px 15px;
+  }
+  .gallery-item img {
+    height: 180px;
+  }
+  .section-title {
+    font-size: 22px;
+  }
+}
+
+/* ==== Footer ==== */
+footer {
+  background: #e3c672;
+  padding: 30px 15px;
+  margin-top: 50px;
+}
+
+footer a {
+  color: #000;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+footer a:hover {
+  color: var(--brand);
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./landingpage.html">
+        <img src="./image2/logo1-removebg-preview.png" width="44" height="44" alt="logo">
+        The Historical Monuments
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./North1.html">North</a></li>
+              <li><a class="dropdown-item" href="./South1.html">South</a></li>
+              <li><a class="dropdown-item" href="./east.html">East</a></li>
+              <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+  
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="./sitemap.html">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+    <h1>Explore the World’s Timeless Monuments</h1>
+<p>Step into a visual journey through the timeless wonders of our world.</p>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION: NORTH (8) ===== -->
+  <section id="north" class="pt-4">
+    <h2 class="section-title">North</h2>
+    <p class="section-sub">Famous monuments in northern latitudes and northern hemisphere.</p>
+    <div class="container grid-wrapper">
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="./image2/taj mahal.jpg" alt="Taj Mahal">
+          <div class="overlay"><h5>Taj Mahal</h5><p>Agra’s marble mausoleum — a global symbol of love.</p></div>
+          <div class="caption">Taj Mahal — India</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/eiffel tower 2.jfif" alt="Eiffel Tower">
+          <div class="overlay"><h5>Eiffel Tower</h5><p>Parisian iron icon and city observatory.</p></div>
+          <div class="caption">Eiffel Tower — France</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/forbidden city.jpg" alt="Forbidden City">
+          <div class="overlay"><h5>Forbidden City</h5><p>Vast imperial palace complex in Beijing.</p></div>
+          <div class="caption">Forbidden City — China</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/stonehenge.jpg" alt="Stonehenge">
+          <div class="overlay"><h5>Stonehenge</h5><p>Mysterious prehistoric stone circle in England.</p></div>
+          <div class="caption">Stonehenge — United Kingdom</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/prague castle.jpg" alt="Prague Castle">
+          <div class="overlay"><h5>Prague Castle</h5><p>Historic fortress and seat of Czech rulers.</p></div>
+          <div class="caption">Prague Castle — Czech Republic</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/golden gate bridge.avif" alt="Golden Gate Bridge">
+          <div class="overlay"><h5>Golden Gate Bridge</h5><p>San Francisco’s iconic suspension bridge.</p></div>
+          <div class="caption">Golden Gate — USA</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/alhambra.webp" alt="Alhambra">
+          <div class="overlay"><h5>Alhambra</h5><p>Granada’s ornate Moorish palace complex.</p></div>
+          <div class="caption">Alhambra — Spain</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/alcatraz.jpg" alt="Alcatraz">
+          <div class="overlay"><h5>Alcatraz</h5><p>Historic island prison in San Francisco Bay.</p></div>
+          <div class="caption">Alcatraz — USA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="height:10px"></div>
+
+  <!-- ===== SECTION: SOUTH (8) ===== -->
+  <section id="south">
+    <h2 class="section-title">South</h2>
+    <p class="section-sub">Iconic sites in southern latitudes and southern hemisphere.</p>
+    <div class="container grid-wrapper">
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="./image2/chichen.jpg" alt="Christ the Redeemer">
+          <div class="overlay"><h5>Christ the Redeemer</h5><p>Colossal statue overlooking Rio de Janeiro.</p></div>
+          <div class="caption">Christ the Redeemer — Brazil</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/sydney opera house.jpg" alt="Sydney Opera House">
+          <div class="overlay"><h5>Sydney Opera House</h5><p>Expressionist masterpiece on Sydney Harbour.</p></div>
+          <div class="caption">Sydney Opera House — Australia</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/manchu.jpg" alt="Machu Picchu">
+          <div class="overlay"><h5>Machu Picchu</h5><p>Ancient Incan citadel high in the Andes.</p></div>
+          <div class="caption">Machu Picchu — Peru</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/moai.webp" alt="Moai">
+          <div class="overlay"><h5>Moai Statues</h5><p>Mysterious monolithic figures on Rapa Nui.</p></div>
+          <div class="caption">Moai — Easter Island (Chile)</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/table mountain.jpg" alt="Table Mountain">
+          <div class="overlay"><h5>Table Mountain</h5><p>Flat-topped landmark overlooking Cape Town.</p></div>
+          <div class="caption">Table Mountain — South Africa</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/uluru.webp" alt="Uluru">
+          <div class="overlay"><h5>Uluru</h5><p>Massive sandstone monolith sacred to Indigenous Australians.</p></div>
+          <div class="caption">Uluru — Australia</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/lencois mara.avif" alt="Lençóis Maranhenses">
+          <div class="overlay"><h5>Lençóis Maranhenses</h5><p>Unique sand-dune lagoons in northeastern Brazil.</p></div>
+          <div class="caption">Lençóis Maranhenses — Brazil</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/avenue of baobabs.jpg" alt="Avenue of Baobabs">
+          <div class="overlay"><h5>Avenue of the Baobabs</h5><p>Striking baobab trees along a dirt road in Madagascar.</p></div>
+          <div class="caption">Avenue of Baobabs — Madagascar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="height:10px"></div>
+
+  <!-- ===== SECTION: EAST (8) ===== -->
+  <section id="east">
+    <h2 class="section-title">East</h2>
+    <p class="section-sub">Monuments associated with eastern regions and historic East.</p>
+    <div class="container grid-wrapper">
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="./image2/angkor wat.jpg" alt="Angkor Wat">
+          <div class="overlay"><h5>Angkor Wat</h5><p>Largest religious monument and Khmer masterpiece.</p></div>
+          <div class="caption">Angkor Wat — Cambodia</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/shwedgan.jpg" alt="Shwedagon">
+          <div class="overlay"><h5>Shwedagon Pagoda</h5><p>Gilded stupa and major Buddhist pilgrimage site.</p></div>
+          <div class="caption">Shwedagon Pagoda — Myanmar</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/forbidden city.jpg" alt="Forbidden City (again)">
+          <div class="overlay"><h5>Forbidden City</h5><p>Imperial palace complex in Beijing.</p></div>
+          <div class="caption">Forbidden City — China</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/tokyo tower.jpg" alt="Tokyo Tower">
+          <div class="overlay"><h5>Tokyo Tower</h5><p>Tokyo’s red-and-white communications and observation tower.</p></div>
+          <div class="caption">Tokyo Tower — Japan</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/mahabodhi.jpg" alt="Mahabodhi">
+          <div class="overlay"><h5>Mahabodhi Temple</h5><p>Site of Buddha’s enlightenment in Bodh Gaya.</p></div>
+          <div class="caption">Mahabodhi Temple — India</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/umayyad mosque.webp" alt="Umayyad Mosque (Damascus)">
+          <div class="overlay"><h5>Umayyad Mosque</h5><p>One of the oldest and largest mosques, in Damascus.</p></div>
+          <div class="caption">Umayyad Mosque — Syria</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/himeji castle.jpg" alt="Himeji Castle">
+          <div class="overlay"><h5>Himeji Castle</h5><p>Japan’s iconic white castle; superbly preserved.</p></div>
+          <div class="caption">Himeji Castle — Japan</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/taj mahal.jpg" alt="Taj Mahal (again)">
+          <div class="overlay"><h5>Taj Mahal</h5><p>Iconic mausoleum of Mughal architecture.</p></div>
+          <div class="caption">Taj Mahal — India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="height:10px"></div>
+
+  <!-- ===== SECTION: WEST (8) ===== -->
+  <section id="west">
+    <h2 class="section-title">West</h2>
+    <p class="section-sub">Landmarks associated with western cultures and places.</p>
+    <div class="container grid-wrapper">
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="./image2/coloseum,rome.jpg" alt="Colosseum">
+          <div class="overlay"><h5>Colosseum</h5><p>Ancient Roman amphitheatre and gladiatorial arena.</p></div>
+          <div class="caption">Colosseum — Italy</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/Acropolis of Athens.jfif" alt="Acropolis">
+          <div class="overlay"><h5>Acropolis</h5><p>Ancient citadel crowned by the Parthenon.</p></div>
+          <div class="caption">Acropolis — Greece</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/neuschwanstein.jpg" alt="Neuschwanstein">
+          <div class="overlay"><h5>Neuschwanstein</h5><p>Fairytale Bavarian castle inspiring many artists.</p></div>
+          <div class="caption">Neuschwanstein — Germany</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/brandenburg gate.jpg" alt="Brandenburg Gate">
+          <div class="overlay"><h5>Brandenburg Gate</h5><p>Berlin’s neoclassical symbol of unity.</p></div>
+          <div class="caption">Brandenburg Gate — Germany</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/sagrada.jpg" alt="Sagrada Familia">
+          <div class="overlay"><h5>Sagrada Família</h5><p>Gaudí’s monumental basilica in Barcelona.</p></div>
+          <div class="caption">Sagrada Família — Spain</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/bigban.avif" alt="Big Ben">
+          <div class="overlay"><h5>Big Ben (Elizabeth Tower)</h5><p>London’s iconic clock tower by the Thames.</p></div>
+          <div class="caption">Big Ben — United Kingdom</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/trafalgar.jpg" alt="Trafalgar Square">
+          <div class="overlay"><h5>Trafalgar Square</h5><p>Historic public square and landmark in central London.</p></div>
+          <div class="caption">Trafalgar Square — United Kingdom</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="./image2/mont saint.jpg" alt="Mont Saint-Michel">
+          <div class="overlay"><h5>Mont Saint-Michel</h5><p>Tidal island monastery rising from Normandy’s sands.</p></div>
+          <div class="caption">Mont Saint-Michel — France</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="height:10px"></div>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h4 style="font-family:'Playfair Display',serif;">The Historical Monumental</h4>
+          <p>Celebrating global heritage — photos, short notes and travel inspiration from around the world.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-2">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#travel">Travel</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <h6>Follow Us</h6>
+          <div class="mt-2 d-flex gap-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4" style="font-size:14px;">
+        © <span id="year"></span> The Historical Monuments. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

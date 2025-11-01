@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <style>
+        .navbar {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #e0c89e;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #7B3F00 !important;
+            transition: color 0.3s ease;
+        }
+
+        .navbar .nav-link:hover {
+            color: #d1a541 !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 22px;
+            color: #7B3F00 !important;
+        }
+
+        .navbar-brand img {
+            border-radius: 10px;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #f0d8a1, #e3c672);
+            padding: 40px 20px;
+            color:#000000;
+        }
+
+        footer a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+        
+        .hero-section {
+            background: linear-gradient(120deg, #fff5e6, #fdf1db);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero-section h1 {
+            font-size: 48px;
+            color: #7B3F00;
+            font-weight: 700;
+        }
+
+        .hero-section p {
+            font-size: 18px;
+            color: #5a4230;
+            max-width: 700px;
+            margin: 10px auto 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .product-card h3 {
+            margin-top: 10px;
+            color: brown;
+            font-size: 22px;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .product-card .view-detail-btn {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #7B3F00;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        .product-card .view-detail-btn:hover {
+            background-color: #d1a541;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #f0d8a1, #e3c672);
+            padding: 40px 20px;
+            color:#000000;
+        }
+
+        footer a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom Media Queries */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 32px;
+            }
+
+            .product-card {
+                width: 100%; /* Cards take full width on small screens */
+            }
+
+            .product-grid {
+                flex-direction: column; /* Stack the cards vertically */
+            }
+
+            footer .col-md-4 {
+                margin-bottom: 20px;
+            }
+        }
+
+    </style>
+
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+                <img src="./image2/monument logo.jpg" width="44" height="44">
+                The Historical Monuments
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./North1.html">North</a></li>
+                            <li><a class="dropdown-item" href="./South1.html">South</a></li>
+                            <li><a class="dropdown-item" href="./east.html">East</a></li>
+                            <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./sitemap.html">Site Map</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section mt-5">
+        <h1>East Monuments</h1>
+        <p>“The East does not just build monuments — it carves dreams in marble.”</p>
+    </section>
+
+    <!-- Row 1: 3 cards -->
+    <div class="product-grid row-1">
+        <div class="product-card">
+            <img src="./image2/charminar india.avif" alt="">
+            <h3>Charminar India</h3>
+            <!-- View Detail button as a link -->
+            <a href="./east-a.html#charminar" class="view-detail-btn">View Detail</a>
+        </div>
+        <div class="product-card">
+            <img src="./image2/kaaba.jfif" alt="">
+            <h3>Khana Kaaba</h3>
+            <!-- View Detail button as a link -->
+            <a href="./east-a.html#kaaba" class="view-detail-btn">View Detail</a>
+        </div>
+        <div class="product-card">
+            <img src="./image2/roza e rasool.jpg" alt="roza">
+            <h3>Roza Rasool</h3>
+            <!-- View Detail button as a link -->
+            <a href="./east-a.html#roza" class="view-detail-btn">View Detail</a>
+        </div>
+    </div>
+
+    <!-- Row 2: 2 cards (centered) -->
+    <div class="product-grid row-2">
+        <div class="product-card">
+            <img src="./image2/buraj khalifa.avif" alt="">
+            <h3>Buraj Khalifa</h3>
+            <!-- View Detail button as a link -->
+            <a href="./east-a.html#buraj" class="view-detail-btn">View Detail</a>
+        </div>
+        <div class="product-card">
+            <img src="./image2/taj mahal.jpg" alt="">
+            <h3>Taj Mahal</h3>
+            <!-- View Detail button as a link -->
+            <a href="./east-a.html#taj" class="view-detail-btn">View Detail</a>
+        </div>
+    </div>
+
+    <section class="container text-center my-5">
+        <h2 style="color:#7B3F00; font-weight:700; margin-bottom: 20px;">About East Monuments</h2>
+        <p style="font-size:18px; color:#5a4230; max-width:700px; margin: 0 auto 30px;">
+        “From the domes of Delhi to the sands of Petra — the East remembers.”
+        </p>
+        <ul style="list-style-type: none; padding: 0; color: #000000; font-weight: 100px; max-width: 500px; margin: 0 auto;">
+            <li>•Masjid al-Haram (Saudi Arabia) – The holiest site in Islam, home to the sacred Kaaba.</li>
+            <li>• Taj Mahal (India) – The eternal symbol of love and one of the world’s most beautiful mausoleums.</li>
+            <li>• Kaaba (Mecca, Saudi Arabia) – The sacred cube-shaped house of Allah and the holiest site in Islam.</li>
+            <li>• Burj Khalifa (Dubai, UAE) – The tallest building in the world, touching the sky with modern brilliance.</li>
+            <li>• Charminar (Hyderabad, India) – The iconic monument of Hyderabad, symbolizing history and culture.</li>
+        </ul>
+        <blockquote style="margin-top:40px; font-style: italic; color: #573400; font-size: 20px;">
+            "In every stone, a story; in every monument, a legacy."
+        </blockquote>
+    </section>
+    
+    <footer id="contact">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-md-4">
+            <h4 style="font-family:'Playfair Display',serif;">The Historical Monumental</h4>
+            <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Quick Links</h6>
+            <ul class="list-unstyled mt-2">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./gallery.html">Gallery</a></li>
+              <li><a href="./about.html">About</a></li>
+              <li><a href="./index.html">Travel</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Follow Us</h6>
+            <div class="mt-2 d-flex gap-3">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4" style="font-size:14px;">
+          © <span id="year"></span>The Historical Monumental. All rights reserved.
+        </div>
+      </div>
+    </footer>
+   
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

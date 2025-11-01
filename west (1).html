@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <style>
+       .navbar {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #e0c89e;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #7B3F00 !important;
+            transition: color 0.3s ease;
+        }
+
+        .navbar .nav-link:hover {
+            color: #d1a541 !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 22px;
+            color: #7B3F00 !important;
+        }
+
+        .navbar-brand img {
+            border-radius: 10px;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #f0d8a1, #e3c672);
+            padding: 40px 20px;
+            color:#000000;
+        }
+
+        footer a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+        
+        .hero-section {
+            background: linear-gradient(120deg, #fff5e6, #fdf1db);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero-section h1 {
+            font-size: 48px;
+            color: #7B3F00;
+            font-weight: 700;
+        }
+
+        .hero-section p {
+            font-size: 18px;
+            color: #5a4230;
+            max-width: 700px;
+            margin: 10px auto 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .product-card h3 {
+            margin-top: 10px;
+            color: brown;
+            font-size: 22px;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .product-card .view-detail-btn {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #7B3F00;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        .product-card .view-detail-btn:hover {
+            background-color: #d1a541;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 36px;
+            }
+
+            .product-grid {
+                gap: 10px;
+            }
+
+            .product-card {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .navbar-brand {
+                font-size: 20px;
+            }
+
+            .navbar .nav-link {
+                font-size: 14px;
+            }
+
+            footer {
+                font-size: 14px;
+            }
+
+            .container text-center my-5 h2 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section h1 {
+                font-size: 28px;
+            }
+
+            .product-card {
+                width: 100%;
+                max-width: 250px;
+            }
+
+            footer {
+                font-size: 12px;
+            }
+
+            .product-card h3 {
+                font-size: 18px;
+            }
+
+            .product-card .view-detail-btn {
+                font-size: 12px;
+                padding: 8px 12px;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+                <img src="./image2/logo1-removebg-preview.png" width="44" height="44">
+                The Historical Monuments
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./North1.html">North</a></li>
+                            <li><a class="dropdown-item" href="./South1.html">South</a></li>
+                            <li><a class="dropdown-item" href="./east.html">East</a></li>
+                            <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./sitemap.html">Site Map</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section mt-5">
+        <h1>West Monuments</h1>
+        <p>In the west, every monument tells a tale of courage, hope, and the frontier spirit.</p>
+    </section>
+
+    <!-- Row 1: 3 cards -->
+    <div class="product-grid row-1">
+        <div class="product-card">
+            <img src="./image2/eiffel tower.jpg" alt="Eiffel Tower">
+            <h3>Eiffel Tower</h3>
+            <!-- View Detail button as a link -->
+            <a href="./west1.html" class="view-detail-btn">View Detail</a>
+        </div>
+        <div class="product-card">
+            <img src="./image2/Statue-of-Liberty-2.webp" alt="Statue of Liberty">
+            <h3>Statue of Liberty</h3>
+            <!-- View Detail button as a link -->
+            <a href="./west1.html" class="view-detail-btn">View Detail</a>
+        </div>
+        <div class="product-card">
+            <img src="./image2/coloseum,rome.jpg" alt="Colosseum">
+            <h3>Colosseum</h3>
+            <!-- View Detail button as a link -->
+            <a href="./west1.html" class="view-detail-btn">View Detail</a>
+        </div>
+    </div>
+
+    <!-- Row 2: 2 cards (centered) -->
+    <div class="product-grid row-2">
+        <div class="product-card">
+            <img src="./image2/stonehenge.jpg" alt="Stonehenge">
+            <h3>Stonehenge</h3>
+            <!-- View Detail button as a link -->
+            <a href="./west (1).html" class="view-detail-btn">View Detail</a>
+        </div>
+        <div class="product-card">
+            <img src="./image2/Acropolis of Athens.jfif" alt="Acropolis of Athens">
+            <h3>Acropolis of Athens</h3>
+            <!-- View Detail button as a link -->
+            <a href="./west1.html" class="view-detail-btn">View Detail</a>
+        </div>
+    </div>
+
+    <section class="container text-center my-5">
+        <h2 style="color:#7B3F00; font-weight:700; margin-bottom: 20px;">About West Monuments</h2>
+        <p style="font-size:18px; color:#5a4230; max-width:700px; margin: 0 auto 30px;">
+            The west is home to iconic monuments that symbolize history, innovation, and the spirit of exploration.
+        </p>
+        <ul style="list-style-type: none; padding: 0; color: #000000; font-weight: 100px; max-width: 500px; margin: 0 auto;">
+            <li>• The Eiffel Tower represents the beauty and engineering marvel of France.</li>
+            <li>• The Statue of Liberty stands as a symbol of freedom and hope.</li>
+            <li>• The Colosseum reflects the grandeur of ancient Rome.</li>
+            <li>• Stonehenge holds mysteries of prehistoric times.</li>
+            <li>• The Acropolis of Athens showcases ancient Greek civilization and art.</li>
+        </ul>
+        <blockquote style="margin-top:40px; font-style: italic; color: #573400; font-size: 20px;">
+            "In every stone, a story; in every monument, a legacy."
+        </blockquote>
+    </section>
+    
+    <footer id="contact">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-md-4">
+            <h4 style="font-family:'Playfair Display',serif;">The HistoricalMonumental</h4>
+            <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Quick Links</h6>
+            <ul class="list-unstyled mt-2">
+             <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#travel">Travel</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Follow Us</h6>
+            <div class="mt-2 d-flex gap-3">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4" style="font-size:14px;">
+          © <span id="year"></span>The Historical Monumental. All rights reserved.
+        </div>
+      </div>
+    </footer>
+   
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

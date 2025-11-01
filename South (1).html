@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historical Monuments of North</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <style>
+    .navbar {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #e0c89e;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar .nav-link {
+      font-weight: 500;
+      color: #7B3F00 !important;
+      transition: color 0.3s ease;
+    }
+
+    .navbar .nav-link:hover {
+      color: #d1a541 !important;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 22px;
+      color: #7B3F00 !important;
+    }
+
+    .navbar-brand img {
+      border-radius: 10px;
+      margin-right: 10px;
+      object-fit: cover;
+    }
+
+    .hero-section {
+      background: linear-gradient(120deg, #fff5e6, #fdf1db);
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero-section h1 {
+      font-size: 48px;
+      color: #7B3F00;
+      font-weight: 700;
+    }
+
+    .hero-section p {
+      font-size: 18px;
+      color: #5a4230;
+      max-width: 700px;
+      margin: 10px auto 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: black;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+
+    body {
+      background-color: #ffffff;
+      color: black;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .featurette img {
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+      height: 300px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .featurette-background {
+      background: linear-gradient(120deg, #fff5e6, #fdf1db);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      color: black;
+    }
+
+    .featurette-heading {
+      color: #7B3F00;
+      font-weight: bold;
+    }
+
+    .featurette p {
+      font-size: 16px;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    @media (max-width: 768px) {
+      .featurette img {
+        height: auto;
+      }
+    }
+
+    h1,
+    h2,
+    h3,
+    .featurette-heading {
+      font-family: 'Georgia', serif;
+    }
+
+
+
+    .featurette-background {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .featurette-heading {
+      color: #7c4c07;
+    }
+
+    .featurette img {
+      border-radius: 8px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .featurette-divider {
+      border-top: 2px solid #ffb672;
+      margin: 3rem 0;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #f0d8a1, #e3c672);
+      padding: 40px 20px;
+      color: #000000;
+    }
+
+    footer a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+        <img src="./images (1)/logo.png" width="44" height="44">
+        The Historical Monuments
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./North1.html">North</a></li>
+              <li><a class="dropdown-item" href="./South1.html">South</a></li>
+              <li><a class="dropdown-item" href="./east.html">East</a></li>
+              <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./index.html">Travel/Advertise</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./sitemap.html">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section mt-5">
+    <h1>South Monuments</h1>
+    <p>“In the South, temples rise like hymns in stone — each carving a melody of devotion and dynasty.”</p>
+  </section>
+
+  <main class="container py-4">
+    <div id="toothtemple" class="row featurette featurette-background">
+      <div class="col-md-7">
+        <h2 class="featurette-heading fw-normal lh-1">Temple of the Tooth <span class="text-body-secondary">Kandy, Sri
+            Lanka</span></h2>
+        <p>
+          The Temple of the Tooth, or Sri Dalada Maligawa, is one of the most sacred Buddhist temples in the world.
+          Located in the royal city of Kandy, it houses the relic of the sacred tooth of the Buddha, believed to have
+          been brought to Sri Lanka in the 4th century CE. Built within the royal palace complex, the temple became a
+          symbol of both spiritual and political authority for the Sinhalese kings. Its golden-roofed shrine, beautiful
+          moat, and intricate carvings reflect the splendor of Kandyan architecture. The temple’s inner sanctum
+          enshrines the tooth relic in a series of golden caskets shaped like stupas. Every year, the grand Esala
+          Perahera festival celebrates the relic with majestic processions of elephants, drummers, and dancers.
+          Recognized as a UNESCO World Heritage Site, the Temple of the Tooth remains a beacon of faith, devotion, and
+          cultural pride in Sri Lanka’s rich Buddhist heritage.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <img src="./images (1)/Temple of tooth.jpg" alt="Temple of the Tooth" class="img-fluid mx-auto d-block">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+    <div id="shoretemple" class="row featurette featurette-background">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading fw-normal lh-1">Shore Temple <span
+            class="text-body-secondary">Mahabalipuram</span></h2>
+        <p>
+          The Shore Temple, standing gracefully on the coast of the Bay of Bengal, is one of the earliest structural
+          temples in South India. Built during the reign of the Pallava king Narasimhavarman II in the 8th century CE,
+          it represents a transition from rock-cut architecture to free-standing stone temples. The temple complex
+          consists of three shrines, two dedicated to Lord Shiva and one to Lord Vishnu, enclosed by sculptures of
+          seated Nandi bulls. Carved from granite blocks, the temple has withstood centuries of sea winds and storms.
+          Its pyramidal towers rise majestically against the ocean backdrop, creating a timeless silhouette. Once part
+          of the legendary “Seven Pagodas” mentioned by ancient sailors, it remains a testament to Pallava
+          craftsmanship. Today, the Shore Temple is a UNESCO World Heritage Site and a serene symbol of Tamil Nadu’s
+          ancient maritime and artistic glory.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <img src="./images (1)/shoretemple.jpg" alt="Shore Temple" class="img-fluid mx-auto d-block">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+    <div id="mysorepalace" class="row featurette featurette-background">
+      <div class="col-md-7">
+        <h2 class="featurette-heading fw-normal lh-1">Mysore Palace <span class="text-body-secondary">Mysuru</span></h2>
+        <p>
+          Mysore Palace, also known as Amba Vilas Palace, is one of India’s most magnificent royal residences and a
+          prime example of Indo-Saracenic architecture. Built between 1897 and 1912 by Maharaja Krishnaraja Wadiyar IV,
+          it stands on the site of earlier wooden palaces destroyed by fire. The palace features majestic domes,
+          intricately carved arches, marble floors, and stained glass ceilings that illuminate its vast Durbar Hall. The
+          royal family of Mysore still resides in a part of the complex, while the rest is open to visitors. The palace
+          glows spectacularly at night when lit by nearly 100,000 bulbs, especially during the Dussehra festival. With
+          its grand courtyards, silver doors, and opulent artifacts, Mysore Palace remains a living symbol of
+          Karnataka’s regal past and artistic excellence, drawing millions of tourists from across the world each year.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <img src="./images (1)/mysorepalace.jpg" alt="Mysore Palace" class="img-fluid mx-auto d-block">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+    <div id="golcondafort" class="row featurette featurette-background">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading fw-normal lh-1">Golconda Fort <span class="text-body-secondary">Hyderabad</span>
+        </h2>
+        <p>
+          Golconda Fort, located on the outskirts of Hyderabad, is one of India’s greatest medieval fortresses and a
+          testament to Deccan engineering. Originally built by the Kakatiya rulers in the 13th century, it was later
+          expanded by the Qutb Shahi dynasty into a massive citadel. The fort is renowned for its advanced acoustics — a
+          hand clap at the entrance can be heard at the top of the hill nearly a kilometer away. It once controlled the
+          flourishing diamond trade, with the famous Koh-i-Noor and Hope diamonds believed to have been mined nearby.
+          The fort’s thick walls, royal chambers, and watchtowers speak of its past grandeur. Though partially in ruins,
+          its charm remains undiminished. Each evening, the fort comes alive with a light and sound show that recounts
+          its history, reminding visitors of Golconda’s legacy of wealth, power, and innovation.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <img src="./images (1)/golcondofort.webp" alt="Golconda Fort" class="img-fluid mx-auto d-block">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div id="meenakshi" class="row featurette featurette-background">
+      <div class="col-md-7">
+        <h2 class="featurette-heading fw-normal lh-1">Meenakshi Temple <span class="text-body-secondary">Madurai</span>
+        </h2>
+        <p>
+          The Meenakshi Amman Temple in Madurai, Tamil Nadu, is one of the most spectacular examples of Dravidian
+          architecture and a vibrant center of Hindu worship. Dedicated to Goddess Meenakshi, an incarnation of Parvati,
+          and her consort Lord Sundareswarar (Shiva), the temple’s origins date back over 2,500 years, with its current
+          structure built during the Nayak dynasty in the 16th century. The temple complex covers 14 acres, featuring 12
+          towering gopurams (gateway towers) covered with thousands of colorful sculptures depicting gods, goddesses,
+          and mythological scenes. The sanctum houses finely crafted idols of Meenakshi and Sundareswarar, symbolizing
+          divine love and balance. The temple’s annual Chithirai Festival, celebrating their celestial wedding, attracts
+          millions of devotees. A UNESCO nominee, Meenakshi Temple continues to embody the artistic, cultural, and
+          spiritual essence of Tamil civilization.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <img src="./images (1)/meenakshitemple.webp" alt="Meenakshi Temple" class="img-fluid mx-auto d-block">
+      </div>
+    </div>
+
+  </main>
+
+
+  <a href="./images (1)/south pdf.pdf" download class="download-btn">Download as PDF</a>
+  <div class="text-center py-2" style="background:#f8e4b2; font-size:15px;">
+    <a href="#" style="color:#000; text-decoration:none; font-weight:500;">
+      ↑ Back to Top
+    </a>
+  </div>
+
+  <footer id="contact" style="background: linear-gradient(90deg, #f0d8a1, #e3c672); padding:40px 20px; color:#000;">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h4 style="font-family:'Playfair Display',serif;">The Historical Monumental</h4>
+          <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-2">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#travel">Travel</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 text-center">
+          <h6 class="mb-3">Follow Us</h6>
+          <div class="social-icons d-flex justify-content-center gap-3">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4" style="font-size:14px;">
+        © <span id="year"></span>The Historical Monumental. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+
+
+
+</body>
+
+</html>

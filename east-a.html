@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>East Monuments</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+  
+        }
+
+        h2.pb-2 {
+            padding: 15px;
+            color: brown;
+            text-align: center;
+            font-size: 50px;
+        }
+
+        .featurette-heading {
+            color: rgb(92, 54, 54);
+            padding-right: 5px;
+        }
+
+        .lead {
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+        }
+
+        .featurette-divider {
+            margin: 5rem 0;
+        }
+                .featurette-box {
+           background: linear-gradient(120deg, #fff5e6, #fdf1db) ;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            margin-bottom: 40px;
+        }
+
+        img.featurette-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .navbar {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #e0c89e;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #7B3F00 !important;
+            transition: color 0.3s ease;
+        }
+
+        .navbar .nav-link:hover {
+            color: #d1a541 !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 22px;
+            color: #7B3F00 !important;
+        }
+
+        .navbar-brand img {
+            border-radius: 10px;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+
+        .footer-full {
+            width: 100vw;
+            margin-left: calc(50% - 50vw);
+            background: linear-gradient(90deg, #f0d8a1, #e3c672);
+            color: #000;
+            padding: 40px 0 20px 0;
+            box-sizing: border-box;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 3vw;
+        }
+
+        footer a {
+            color: #000;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #7B3F00;
+        }
+
+        footer h4,
+        footer h6 {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        footer ul {
+            padding: 0;
+            list-style: none;
+        }
+
+        footer ul li {
+            margin-bottom: 8px;
+        }
+
+        footer .d-flex a i {
+            font-size: 18px;
+            color: #000;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        footer .d-flex a:hover i {
+            color: #7B3F00;
+            transform: scale(1.2);
+        }
+
+        footer .text-center {
+            font-size: 14px;
+        }
+
+        .download-btn {
+            display: block;
+            margin: 40px auto;
+            padding: 12px 30px;
+            background-color: brown;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #a0522d;
+        }
+
+        /* Custom Responsive Styles */
+        @media (max-width: 768px) {
+            h2.pb-2 {
+                font-size: 36px;
+            }
+
+            .navbar-brand {
+                font-size: 18px;
+            }
+
+            .featurette-heading {
+                font-size: 24px;
+            }
+
+            .lead {
+                font-size: 14px;
+            }
+
+            .featurette-divider {
+                margin: 3rem 0;
+            }
+
+            .navbar .nav-link {
+                font-size: 14px;
+            }
+
+            footer h4 {
+                font-size: 18px;
+            }
+
+            footer h6 {
+                font-size: 16px;
+            }
+
+            footer .text-center {
+                font-size: 12px;
+            }
+
+            .download-btn {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar .nav-link {
+                font-size: 12px;
+            }
+
+            h2.pb-2 {
+                font-size: 28px;
+            }
+
+            .featurette-heading {
+                font-size: 20px;
+            }
+
+            .lead {
+                font-size: 12px;
+            }
+
+            .footer-content {
+                padding: 0 2vw;
+            }
+
+            .download-btn {
+                font-size: 14px;
+                padding: 10px 20px;
+            }
+        }
+
+         .hero-section {
+            background: linear-gradient(120deg, #fff5e6, #fdf1db);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero-section h1 {
+            font-size: 48px;
+            color: #7B3F00;
+            font-weight: 700;
+        }
+
+        .hero-section p {
+            font-size: 18px;
+            color: #5a4230;
+            max-width: 700px;
+            margin: 10px auto 0;
+        }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+        <img src="./monument logo.jpg" width="44" height="44">
+        The Historical Monuments
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./North1.html">North</a></li>
+              <li><a class="dropdown-item" href="./South1.html">South</a></li>
+              <li><a class="dropdown-item" href="./east.html">East</a></li>
+              <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./sitemap.html">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section mt-5">
+    <h1>East Monuments</h1>
+    <p>Journey through ancient temples, dynasties, and sacred landmarks of Asia.</p>
+</section>
+  <div class="container" id="page-content">
+    <div class="heading" style="margin-top: 70px;">
+      
+    </div>
+
+    <!-- Charminar -->
+     <div class="featurette-box">
+    <div class="row featurette" id="charminar">
+      <div class="col-md-7">
+        <h2 class="featurette-heading">Charminar, India
+          <span class="text-danger">"Fill this my city with people as, Thou hast filled the river with fishes, O Lord."</span>
+        </h2>
+        <p class="lead">Charminar was built in 1591 by Sultan Mohammed Quli Qutb Shah to commemorate the end of a deadly plague in Hyderabad. This architectural marvel features four grand minarets and beautifully detailed carvings. The Charminar is a classic example of Indo-Islamic architecture, blending Persian influences with Indian craftsmanship. Over time, it has become the beating heart of Hyderabad, surrounded by vibrant markets and cultural landmarks. Today, it stands as a proud symbol of Hyderabad’s rich heritage and timeless beauty.</p>
+      </div>
+      <div class="col-md-5">
+        <img src="./image2/charminar india.avif" alt="Charminar India" class="featurette-image img-fluid mx-auto">
+      </div>
+    </div>
+</div>
+    <!-- Kaaba -->
+    <hr class="featurette-divider">
+         <div class="featurette-box">
+    <div class="row featurette" id="kaaba">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading">Khana Kaaba
+          <span class="text-danger">"One day you will be at the place you always wanted to be."</span>
+        </h2>
+        <p class="lead">The Kaaba, located in the holy city of Mecca, Saudi Arabia, is the most sacred site in Islam. Muslims around the world face the Kaaba during their prayers, known as the Qibla. According to Islamic belief, it was first built by Prophet Ibrahim (Abraham) and his son Ismail (Ishmael) as the House of God. The Kaaba is draped in a black cloth known as the Kiswah, embroidered with verses from the Quran in gold. Every year, millions of Muslims visit it during Hajj and Umrah, symbolizing unity and devotion to Allah. It stands as the heart of Islam, representing purity, faith, and the oneness of humanity before God.</p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="./image2/kaaba 2.jpg" alt="Khana Kaaba" class="featurette-image img-fluid mx-auto">
+      </div>
+    </div>
+    </div>
+
+    <!-- Roza e Rasool -->
+    <hr class="featurette-divider">
+         <div class="featurette-box">
+    <div class="row featurette" id="roza">
+      <div class="col-md-7">
+        <h2 class="featurette-heading">Roza-e-Rasool
+          <span class="text-danger">"There is incredible joy, love, and peace in the city of Rasool Allah."</span>
+        </h2>
+        <p class="lead">Roza-e-Rasool (also known as Rawdah Mubarak) refers to the sacred resting place of Prophet Muhammad ﷺ, located within Al-Masjid an-Nabawi in Medina, Saudi Arabia. The Prophet was buried in the chamber of his wife Aisha (RA), where he passed away. His close companions, Abu Bakr (RA) and Umar (RA), were later buried beside him. The iconic Green Dome above the tomb was added during the Mamluk era and painted green under Ottoman rule. This holy site is deeply revered by Muslims worldwide, serving as a place of immense spiritual peace, reverence, and love for the Prophet ﷺ.</p>
+      </div>
+      <div class="col-md-5">
+        <img src="./image2/roza e rasool.jpg" alt="Roza e Rasool" class="featurette-image img-fluid mx-auto">
+      </div>
+    </div>
+</div>
+    <!-- Burj Khalifa -->
+    <hr class="featurette-divider">
+         <div class="featurette-box">
+    <div class="row featurette" id="buraj">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading">Burj Khalifa
+          <span class="text-danger">"The Burj Khalifa reaches for the sky, just as dreams should—unwavering, bold, and always aiming higher."</span>
+        </h2>
+        <p class="lead">The Burj Khalifa, located in Dubai, United Arab Emirates, is the tallest building in the world, soaring 828 meters (2,717 feet) into the sky. Designed by architect Adrian Smith of Skidmore, Owings & Merrill, the tower’s design is inspired by Islamic architecture and the desert flower Hymenocallis. Construction began in 2004 and was completed in 2010. Originally named “Burj Dubai,” it was renamed Burj Khalifa in honor of Sheikh Khalifa bin Zayed Al Nahyan for his support. The tower stands as a symbol of ambition, innovation, and modern engineering — representing Dubai’s vision of progress and excellence.</p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="./image2/buraj khalifa.avif" alt="Burj Khalifa" class="featurette-image img-fluid mx-auto">
+      </div>
+    </div>
+    </div>
+
+    <!-- Taj Mahal -->
+    <hr class="featurette-divider">
+         <div class="featurette-box">
+    <div class="row featurette" id="taj">
+      <div class="col-md-7">
+        <h2 class="featurette-heading">Taj Mahal
+          <span class="text-danger">“The Taj Mahal is a timeless symbol of love, built by a heart that refused to forget.”</span>
+        </h2>
+        <p class="lead">The Taj Mahal, located in Agra, India, was built by the Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal. Construction began in 1632 and took over 20 years to complete. Made of pure white marble, the mausoleum blends Persian, Islamic, and Indian architectural styles. Its perfect symmetry, detailed carvings, and changing colors under different lights make it one of the world’s most admired monuments. Recognized as a UNESCO World Heritage Site, the Taj Mahal remains a symbol of eternal love and one of the most visited landmarks on Earth.</p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="./image2/sunrise-at-taj-mahal--agra--uttar-pradash--india-583682538-5b91840bc9e77c0050bdc67b (1).jpg" alt="Taj Mahal" class="featurette-image img-fluid mx-auto">
+      </div>
+    </div>
+</div>
+    <!-- PDF Download Button -->
+<div class="container text-center my-4">
+    <a href="./east-a.html" download class="btn btn-dark" style="background-color: brown; color: white; font-weight: bold; padding: 10px 20px; border-radius: 5px; text-decoration: none;">
+        Download PDF
+    </a>
+</div>
+
+
+  <footer id="contact" class="footer-full">
+    <div class="footer-content">
+      <div class="row gy-4">
+        <div class="col-md-4 col-12">
+          <h4>The Historical Monumental</h4>
+          <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+        </div>
+        <div class="col-md-4 col-12">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-2">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#travel">Travel</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-12">
+          <h6>Follow Us</h6>
+          <div class="mt-2 d-flex gap-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 pt-3 border-top">
+        © <span id="year"></span>The Historical Monumental. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+
+</body>
+</html>

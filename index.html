@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monumental — Historical Monuments</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+  <meta name="theme-color" content="#f7efe0">
+
+  <style>
+    :root{
+      --bg: #fbf8f3;
+      --muted: #6b6352;
+      --accent: #d7b85a;
+      --glass: rgba(255,255,255,0.65);
+      --card-shadow: 0 10px 30px rgba(22,18,10,0.06);
+    }
+
+    body{
+      background: linear-gradient(180deg, #fbf8f3 0%, #f5efe6 100%);
+      color: var(--muted);
+      font-family: 'Inter', sans-serif;
+      margin:0;
+      overflow-x:hidden;
+    }
+
+    
+    .navbar {
+      position: fixed;
+      top: 18px; left: 0; right: 0;
+      z-index: 1050;
+      padding: 0.6rem 1rem;
+      margin: 0 18px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85));
+      box-shadow: 0 6px 24px rgba(23,19,12,0.06);
+      backdrop-filter: blur(6px);
+      transition: all .25s ease;
+    }
+    .navbar.scrolled {   
+    box-shadow: 0 10px 30px rgba(23,19,12,0.1); 
+    }
+    .navbar-brand{
+      font-family:'Playfair Display',serif;
+      font-weight:700;
+      color:#2f2b23;
+    }
+    .nav-link { 
+    color:#3b352b !important; font-weight:600;
+   }
+    .nav-link:hover { 
+    color:var(--accent)!important; 
+    }
+
+    
+    .dropdown-menu { 
+     border-radius:12px;
+     box-shadow:0 10px 20px rgba(20,16,12,0.08);
+     border:none; 
+    }
+    .dropdown-item:hover {   
+    background:rgba(215,184,90,0.1);
+   }
+
+    
+    .hero{
+      min-height:84vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:100px 20px 60px;
+      position:relative;
+    }
+    .hero-bg{
+      position:absolute; 
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      z-index:0;
+      filter: saturate(.9) brightness(.9);
+    }
+    .hero-overlay{
+      position:absolute; inset:0;
+      background:linear-gradient(180deg,rgba(243,236,218,0.6),rgba(247,244,239,0.4));
+      backdrop-filter:blur(3px);
+      z-index:1;
+    }
+    .hero-card{
+      position:relative; z-index:2;
+      background:var(--glass);
+      border-radius:20px;
+      padding:40px 36px;
+      box-shadow:var(--card-shadow);
+      max-width:950px;
+      width:100%;
+      display:flex;
+      flex-wrap:wrap; 
+      gap:30px;
+      align-items:center;
+    }
+    .hero-left{
+     flex:1 1 360px;
+    }
+    .hero-right{
+    flex:0 0 240px;
+    text-align:center;
+    }
+
+    .hero h1{
+      font-family:'Playfair Display',serif;
+      color:#2b2620;
+      font-weight:700;
+      font-size:clamp(28px,4vw,44px);
+      margin-bottom:12px;
+    }
+    .hero p.lead{
+    color:#49433b;
+    margin-bottom:20px;
+    }
+    .btn-accent{
+      background:linear-gradient(90deg,#e0c17a,#d4ae3b);
+      color:#201b12;
+      border-radius:12px;
+      padding:10px 18px;
+      font-weight:700;
+      border:none;
+    }
+    .btn-outline{
+      border:1px solid rgba(43,38,30,0.08);
+      border-radius:12px;
+      background:rgba(255,255,255,0.7);
+      padding:10px 18px;
+      font-weight:600;
+      color:#2b2620;
+    }
+    .tag{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(45,40,31,0.06);
+      color:#3b352b;
+      font-weight:600;
+      font-size:13px;
+      margin-bottom:8px;
+    }
+
+    section{
+    padding:80px 20px;
+    margin-bottom: 8px;
+    }
+
+    .section-title{
+      font-family:'Playfair Display',serif;
+      font-size:30px;
+      color:#2b2620;
+      margin-bottom:8px;
+    }
+    .section-sub{
+    color:#6b6352;
+    margin-bottom:30px;
+  }
+
+    
+    .card-spot{
+      background:#fff;
+      border-radius:16px;
+      padding:18px;
+      box-shadow:0 10px 30px rgba(23,19,12,0.04);
+      transition:all .3s ease;
+      color: #000000;
+    }
+    .card-spot:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(20,16,12,0.08);
+    }
+
+    .mon-img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:12px;
+      margin-bottom:14px;
+    }
+    .card-title{
+    font-weight:700;
+    color:#1f1c19;
+    }
+    .card-desc{
+    color:#000000;
+    font-size:14px;
+    }
+
+    
+    footer{
+      background:linear-gradient(90deg,#f0d8a1,#e3c672);
+      padding:40px 20px;
+      color:#000000;
+    }
+    footer a{
+    color:#000000;
+    text-decoration:none;
+    }
+
+    footer a:hover{
+    color:var(--accent);
+   }
+
+   
+
+     #gallery-preview {
+  margin-bottom: 0 !important;
+  padding-bottom: 40px !important;
+}
+
+   #travel {
+  margin-bottom: 0 !important;
+  padding-bottom: 40px !important;
+}
+
+#worldwonders {
+  margin-top: 0px !important;
+  padding-top: 40px !important;
+}
+
+
+    @media(max-width:767px){
+      .navbar{margin:12px;padding:0.5rem;}
+      .hero-card{padding:28px;gap:18px;}
+      .hero-right{order:-1;flex-basis:100%;}
+      .hero-left{flex-basis:100%;}
+      .mon-img{height:150px;}
+    }
+  </style>
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid px-3">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="./image2/logo1-removebg-preview.png" width="44" height="44" style="border-radius:10px;margin-right:10px;object-fit:cover;">
+      The Historical Monuments
+    </a> 
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link px-3" href="./index.html">Home</a></li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle px-3" href="#gallery" data-bs-toggle="dropdown">Gallery</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./North1.html">North</a></li>
+            <li><a class="dropdown-item" href="./South1.html">South</a></li>
+            <li><a class="dropdown-item" href="./east.html">East</a></li>
+            <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link px-3" href="./about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="./index.html#travel">Travel/Advertise</a></li>
+
+        <li class="nav-item"><a class="nav-link px-3" href="./index.html#feedback">Feedback</a></li>
+
+        <li class="nav-item ms-2">
+          <a class="nav-link px-3" href="./contact.html">Contact</a>
+        </li>
+            <li class="nav-item"><a class="nav-link px-3" href="./sitemap.html">Site Map</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header id="home" class="hero">
+  <img class="hero-bg" src="./image2/banner.webp" alt="">
+  <div class="hero-overlay"></div>
+  <div class="hero-card container" data-aos="fade-up">
+    <div class="hero-left">
+      <span class="tag">Timeless • Architecture • Travel</span>
+      <h1>Discover the Legacy of the World’s Greatest Monuments</h1>
+      <p class="lead">Step into centuries of history — explore curated galleries and stories behind iconic sites from every corner of the globe.</p>
+      <div class="d-flex gap-3 flex-wrap">
+        <a href="#gallery-preview" class="btn btn-outline">Explore Gallery</a>
+        <a href="#travel" class="btn btn-accent">Plan Your Visit</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div style="background:#fff;padding:8px;border-radius:14px;box-shadow:0 8px 20px rgba(23,19,12,0.06);">
+        <img src="./image2/banner 5.webp" style="width:200px;height:120px;object-fit:cover;border-radius:10px;">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="gallery" class="container py-5">
+  <h2 class="section-title text-center fw-bold mb-3" style="color:#3f3f46;">Featured Monuments</h2>
+  <p class="section-sub text-center mb-5 text-muted">Explore the marvels of history — North, South, East & West.</p>
+
+  <div class="row g-4">
+    
+    <div class="col-md-3" data-aos="fade-up">
+      <div class="card-spot text-center p-3 rounded-4 shadow-sm bg-white h-100">
+        <img src="./image2/taj mahal.jpg" class="mon-img rounded-3 mb-3" alt="Taj Mahal" style="width:100%; height:200px; object-fit:cover;">
+        <h5 class="card-title">Taj Mahal</h5>
+        <p class="card-desc text-muted mb-3">Agra, India</p>
+        <a href="./east-a.html" class="btn btn-warning text-dark px-3 py-1">East Monument</a>
+      </div>
+    </div>
+
+    
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+      <div class="card-spot text-center p-3 rounded-4 shadow-sm bg-white h-100">
+        <img src="./image2/eiffel tower.jpg" class="mon-img rounded-3 mb-3" alt="Eiffel Tower" style="width:100%; height:200px; object-fit:cover;">
+        <h5 class="card-title">Eiffel Tower</h5>
+        <p class="card-desc text-muted mb-3">Paris, France</p>
+        <a href="./west1.html" class="btn btn-warning text-dark px-3 py-1">West Monument</a>
+      </div>
+    </div>
+
+    
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+      <div class="card-spot text-center p-3 rounded-4 shadow-sm bg-white h-100">
+        <img src="./image2/kandy.jpg" class="mon-img rounded-3 mb-3" alt="Colosseum" style="width:100%; height:200px; object-fit:cover;">
+        <h5 class="card-title">Temple of Tooth Kandy</h5>
+        <p class="card-desc text-muted mb-3">Sri Lanka</p>
+        <a href="./South1.html" class="btn btn-warning text-dark px-3 py-1">South Monument</a>
+      </div>
+    </div>
+
+    
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+      <div class="card-spot text-center p-3 rounded-4 shadow-sm bg-white h-100">
+        <img src="./image2/red fort.jpg" class="mon-img rounded-3 mb-3" alt="Great Wall" style="width:100%; height:200px; object-fit:cover;">
+        <h5 class="card-title">Red Fort</h5>
+        <p class="card-desc text-muted mb-3">Dheli</p>
+        <a href="./North (1).html" class="btn btn-warning text-dark px-3 py-1">North Monument</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="travel" class="container text-center">
+  <h2 class="section-title">Plan Your Journey</h2>
+  <p class="section-sub">Your gateway to historical adventures — reach monuments by train, bus, or flight.</p>
+
+  <div class="row justify-content-center g-4">
+
+<div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+  <div class="card-spot h-100">
+    <i class="fa-solid fa-train fa-2x mb-3 text-warning"></i>
+    <h5>By Train</h5>
+    <p class="card-desc">
+      Enjoy scenic train journeys to explore monuments like the Eiffel Tower, the Colosseum, or Neuschwanstein Castle.
+      Find train routes and tickets easily worldwide.
+    </p>
+    <a href="https://www.omio.com/trains" target="_blank" class="btn btn-outline mt-2">
+      Search Trains →
+    </a>
+  </div>
+</div>
+
+    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+      <div class="card-spot h-100">
+        <i class="fa-solid fa-bus-simple fa-2x mb-3 text-warning"></i>
+        <h5>By Bus</h5>
+        <p class="card-desc">
+          Buses are available from nearby cities and state transport hubs. 
+          You can visit the <strong>Red Fort</strong> or <strong>India Gate</strong> 
+          easily from the <em>Kashmiri Gate ISBT</em> in Delhi.
+        </p>
+        <a href="https://www.redbus.in/" target="_blank" class="btn btn-outline mt-2">Find Bus Services →</a>
+      </div>
+    </div>
+
+   
+<div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+  <div class="card-spot h-100">
+    <i class="fa-solid fa-plane-departure fa-2x mb-3 text-warning"></i>
+    <h5>By Flight</h5>
+    <p class="card-desc">
+      Fly to major cities near the monuments —
+      <strong>Agra Airport</strong> for the Taj Mahal,
+      <strong>Beijing Capital Airport</strong> for the Great Wall,
+      or <strong>Paris CDG</strong> for the Eiffel Tower.
+    </p>
+    <a href="https://www.google.com/flights" target="_blank" class="btn btn-outline mt-2">
+      Search Flights →
+    </a>
+  </div>
+</div>
+</section>
+<section id="gallery-preview" class="container text-center">
+  <h2 class="section-title">Explore Our Gallery</h2>
+  <p class="section-sub">A glimpse of India’s most stunning historical monuments — click below to explore them all.</p>
+
+  <div class="row g-4 justify-content-center">
+
+    <div class="col-md-3 col-sm-6">
+      <div class="card-spot h-100">
+        <img src="./image2/prague castle.jpg" class="mon-img" alt="prague castle">
+        <h6 class="mt-2">Prague Castle</h6>
+        <p class="card-desc">Historic fortress and seat of Czech rulers.</p>
+      </div>
+    </div>
+    
+    <div class="col-md-3 col-sm-6">
+      <div class="card-spot h-100">
+        <img src="./image2/redeemer.jpg" class="mon-img" alt="Christ the Redeemer">
+        <h6 class="mt-2">Christ the Redeemer</h6>
+        <p class="card-desc">Colossal statue overlooking Rio de Janeiro.</p>
+      </div>
+    </div>
+    
+    <div class="col-md-3 col-sm-6">
+      <div class="card-spot h-100">
+        <img src="./image2/angkor wat.jpg" class="mon-img" alt="Angkor Wat">
+        <h6 class="mt-2">Angkor Wat</h6>
+        <p class="card-desc">Largest religious monument and Khmer masterpiece.</p>
+      </div>
+    </div>
+  
+    <div class="col-md-3 col-sm-6">
+      <div class="card-spot h-100">
+        <img src="./image2/bigban.avif" class="mon-img" alt="Big Ben">
+        <h6 class="mt-2">Big Ben</h6>
+        <p class="card-desc">London’s iconic clock tower by the Thames.</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="mt-5">
+    <a href="./gallery.html" class="btn btn-warning px-4 py-2 fw-semibold" style="border-radius: 30px;">
+      View Full Gallery →
+    </a>
+  </div>
+</section>
+
+
+<section id="worldwonders" class="container text-center" style="padding:80px 20px;">
+  <h2 class="section-title"> World Wonders</h2>
+  <p class="section-sub">
+    Discover the magnificent Seven Wonders of the World — breathtaking creations that showcase 
+    the brilliance, art, and devotion of ancient civilizations. Each wonder tells a story of 
+    innovation, culture, and human perseverance that continues to inspire people across the globe.
+  </p>
+
+  <div class="row justify-content-center g-4 mt-4">
+    
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm">
+        <img src="./image2/taj mahal.jpg" class="card-img-top" style="height:220px;object-fit:cover;" alt="Taj Mahal">
+        <div class="card-body">
+          <h5 class="card-title">Taj Mahal, India</h5>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm">
+        <img src="./image2/wall of china.jpg" class="card-img-top" style="height:220px;object-fit:cover;" alt="Great Wall of China">
+        <div class="card-body">
+          <h5 class="card-title">Great Wall of China</h5>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm">
+        <img src="./image2/coloseum,rome.jpg" class="card-img-top" style="height:220px;object-fit:cover;" alt="Colosseum">
+        <div class="card-body">
+          <h5 class="card-title">Colosseum, Italy</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="mt-5">
+    <a href="./worldwonders.html" class="btn btn-accent px-4 py-2" style="font-weight:500;">
+      Explore All Wonders →
+    </a>
+  </div>
+</section>
+
+
+
+<section id="feedback" style="background: #f9f6f1;">
+  <div class="container py-5">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold" style="color:#3f3f46;">We’d Love Your Feedback</h2>
+      <p class="text-muted">Tell us about your experience exploring the world’s historical monuments.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form id="feedbackForm" class="p-4 rounded-4 shadow-sm" style="background: #fff;">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold">Your Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Enter your name" pattern="[A-Za-z\s]+" title="Name should only contain letters(A-Z or a-z)" required>
+            <small>Only letters allowed</small>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="rating" class="form-label fw-semibold">Rating</label>
+            <select id="rating" class="form-select" required>
+              <option value="">Choose...</option>
+              <option>⭐⭐⭐⭐⭐ Excellent</option>
+              <option>⭐⭐⭐⭐ Good</option>
+              <option>⭐⭐⭐ Average</option>
+              <option>⭐⭐ Poor</option>
+              <option>⭐ Very Poor</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="message" class="form-label fw-semibold">Your Feedback</label>
+            <textarea id="message" class="form-control" rows="4" placeholder="Share your thoughts..." required></textarea>
+          </div>
+
+          <div class="text-center">
+            <button type="submit" class="btn btn-warning text-dark px-5 py-2">Submit Feedback</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script>
+  document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('🎉 Thank you for your feedback! We appreciate your time.');
+    this.reset();
+  });
+</script>
+
+
+
+
+<footer id="contact">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <h4 style="font-family:'Playfair Display',serif;"> The Historical Monumental</h4>
+        <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+      </div>
+      <div class="col-md-4">
+        <h6>Quick Links</h6>
+        <ul class="list-unstyled mt-2">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./index.html#travel">Travel</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6>Follow Us</h6>
+        <div class="mt-2 d-flex gap-3">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4" style="font-size:14px;">
+      © <span id="year"></span>The Historical Monumental. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:800,once:true});
+document.getElementById('year').textContent = new Date().getFullYear();
+window.addEventListener('scroll',()=>{
+  document.querySelector('.navbar').classList.toggle('scrolled',window.scrollY>60);
+});
+</script>
+</body>
+</html>

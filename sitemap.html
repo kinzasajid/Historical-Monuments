@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Map - The Historical Monuments</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+
+  <style>
+    body {
+      background: linear-gradient(180deg, #fbf8f3 0%, #f5efe6 100%);
+      color: var(--muted);
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #e0c89e;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar .nav-link {
+      font-weight: 500;
+      color: #7b3f00;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link.active {
+      color: #d1a541;
+    }
+
+    .navbar .nav-link:hover {
+      color: #d1a541;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 22px;
+      color: #7b3f00 !important;
+    }
+
+    .navbar-brand img {
+      border-radius: 10px;
+      margin-right: 10px;
+      object-fit: cover;
+    }
+
+    section {
+      margin-top: 120px;
+      padding: 60px 20px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #2b2620;
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      color: #6b6352;
+      margin-bottom: 30px;
+    }
+
+    .list-group-item {
+      background-color: #fffaf0;
+      border: 1px solid #f1e0b5;
+      border-radius: 8px !important;
+      margin-bottom: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .list-group-item a {
+      text-decoration: none;
+      color: #7b3f00;
+      font-weight: 500;
+    }
+
+    .list-group-item:hover {
+      background-color: #fbe8b0;
+      transform: translateY(-3px);
+    }
+
+    ul ul {
+      margin-top: 8px;
+      margin-left: 20px;
+    }
+
+    ul ul li a {
+      font-weight: normal;
+      color: #5b4733;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #f0d8a1, #e3c672);
+      padding: 40px 20px;
+      color: #000000;
+    }
+
+    footer a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+        <img src="./image2/logo1-removebg-preview.png" width="44" height="44" />
+        The Historical Monuments
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./North1.html">North</a></li>
+              <li><a class="dropdown-item" href="./South1.html">South</a></li>
+              <li><a class="dropdown-item" href="./east.html">East</a></li>
+              <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./sitemap.html">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section id="sitemap" class="container text-center">
+    <h2 class="section-title">🗺️ Site Map</h2>
+    <p class="section-sub">Explore all pages and sections of the Historical Monuments website.</p>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-8 text-start">
+        <ul class="list-group">
+          <li class="list-group-item">
+            <a href="./index.html"><i class="fa-solid fa-house"></i> Home</a>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./monument.html"><i class="fa-solid fa-landmark"></i> Monuments by Zone</a>
+            <ul>
+              <li><a href="./North1.html">North Zone</a></li>
+              <li><a href="./South1.html">South Zone</a></li>
+              <li><a href="./east.html">East Zone</a></li>
+              <li><a href="./west (1).html">West Zone</a></li>
+            </ul>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./worldwonders.html"><i class="fa-solid fa-globe"></i> World Wonders</a>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./gallery"><i class="fa-solid fa-images"></i> Gallery</a>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./index.html#travel"><i class="fa-solid fa-plane-departure"></i> Travel / Advertisements</a>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./about.html"><i class="fa-solid fa-circle-info"></i> About Us</a>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./index.html#feedback"><i class="fa-solid fa-comments"></i> Feedback</a>
+          </li>
+
+          <li class="list-group-item">
+            <a href="./contact.html"><i class="fa-solid fa-phone"></i> Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <footer id="contact">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h4 style="font-family:'Playfair Display',serif;">The Historical Monumental</h4>
+          <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-2">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#travel">Travel</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Follow Us</h6>
+          <div class="mt-2 d-flex gap-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4" style="font-size:14px;">
+        © <span id="year"></span>The Historical Monumental. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

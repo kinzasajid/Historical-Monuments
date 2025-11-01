@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - The Historical Monuments</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #fffaf3;
+      color: #3f3f46;
+    }
+
+    
+    .navbar {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e0c89e;
+    }
+
+    .navbar .nav-link {
+      color: #7B3F00;
+      font-weight: 500;
+    }
+
+    .navbar .nav-link:hover {
+      color: #d1a541;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: #7B3F00 ;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #fff3dc, #f7e6c4);
+      text-align: center;
+      padding: 100px 20px ;
+    }
+
+    .hero h1 {
+      color: #7B3F00;
+      font-weight: 700;
+      font-size: 45px;
+    }
+
+    .hero p {
+      color: #5a4230;
+      font-size: 18px;
+      max-width: 700px;
+      margin: 10px auto 0;
+    }
+
+    
+    .contact-area {
+      max-width: 1100px;
+      margin: 80px auto;
+      background: #fff5e2;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 50px 40px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 10px;
+      border: 1px solid #d8b778;
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .contact-form textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    .contact-form button {
+      background: #7B3F00;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 40px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #5c2e00;
+    }
+
+    .contact-info {
+      padding: 20px;
+      color: #3f3f46;
+    }
+
+    .contact-info h5 {
+      color: #7B3F00;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .contact-info i {
+      color: #7B3F00;
+      font-size: 20px;
+      margin-right: 10px;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #f0d8a1, #e3c672);
+      padding: 40px 20px;
+      color: #000000;
+    }
+
+    footer a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    footer h6,
+    footer h4 {
+      color: #412100;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+        <img src="./image2/logo1-removebg-preview.png" width="44" height="44" alt="">
+        &nbsp;The Historical Monuments
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./North1.html">North</a></li>
+              <li><a class="dropdown-item" href="./South1.html">South</a></li>
+              <li><a class="dropdown-item" href="./east.html">East</a></li>
+              <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./contact.html">Contact</a></li>
+         <li class="nav-item"><a class="nav-link px-3" href="./sitemap.html">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="hero mt-5">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Reach out for questions, feedback, or collaboration inquiries.</p>
+  </section>
+
+
+  <div class="contact-area">
+    <div class="row align-items-center">
+      
+      <div class="col-md-6 contact-form">
+        <form>
+          <input type="text" placeholder="Your Name" required pattern="[A-Za-z\s]+" title="Name should only contain letters(A-Z or a-z)" required>
+            <small>Only letters allowed</small>
+          <input type="email" placeholder="Your Email" required>
+          <input type="text" placeholder="Your Phone Number" required>
+          <textarea placeholder="Write your Message..." required></textarea>
+          <div class="text-center mt-3">
+            <button type="submit">Send Message</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="col-md-6 contact-info">
+        <h5><i class="fas fa-map-marker-alt"></i>Our Location</h5>
+        <p>Lahore Fort, Lahore, Pakistan</p>
+
+        <h5><i class="fas fa-phone"></i>Helpline</h5>
+        <p>+92 311 456 7890<br>+92 300 654 3210</p>
+
+        <h5><i class="fas fa-envelope"></i>Email Us</h5>
+        <p>info@monuments.pk<br>support@monuments.pk</p>
+
+        <h5><i class="fas fa-clock"></i>Working Hours</h5>
+        <p>Mon - Sat: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h4 style="font-family:'Playfair Display',serif;">The Historical Monumental</h4>
+          <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-2">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#travel">Travel</a></li>
+            <li><a href="./index.html#feedback">Feedback</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Follow Us</h6>
+          <div class="mt-2 d-flex gap-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4" style="font-size:14px;">
+        © <span id="year"></span>The Historical Monumental. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

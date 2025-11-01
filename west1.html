@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments of North</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <style>
+        .navbar {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #e0c89e;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #7B3F00 !important;
+            transition: color 0.3s ease;
+        }
+
+        .navbar .nav-link:hover {
+            color: #d1a541 !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 22px;
+            color: #7B3F00 !important;
+        }
+
+        .navbar-brand img {
+            border-radius: 10px;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+
+        .hero-section {
+            background: linear-gradient(120deg, #fff5e6, #fdf1db);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero-section h1 {
+            font-size: 48px;
+            color: #7B3F00;
+            font-weight: 700;
+        }
+
+        .hero-section p {
+            font-size: 18px;
+            color: #5a4230;
+            max-width: 700px;
+            margin: 10px auto 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+
+        body {
+            background-color: #ffffff;
+            color: #ffffff;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .featurette img {
+            border-radius: 8px;
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+            height: 300px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .featurette-background {
+            background: linear-gradient(120deg, #fff5e6, #fdf1db);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            color: black;
+        }
+
+        .featurette-heading {
+            color: #7B3F00;
+            font-weight: bold;
+        }
+
+        .featurette p {
+            font-size: 16px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        @media (max-width: 768px) {
+            .featurette img {
+                height: auto;
+            }
+        }
+
+        h1,
+        h2,
+        h3,
+        .featurette-heading {
+            font-family: 'Georgia', serif;
+        }
+
+
+
+        .featurette-background {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .featurette-heading {
+            color: #7c4c07;
+        }
+
+        .featurette img {
+            border-radius: 8px;
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .featurette-divider {
+            border-top: 2px solid #ffb672;
+            margin: 3rem 0;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #f0d8a1, #e3c672);
+            padding: 40px 20px;
+            color: #000000;
+        }
+
+        footer a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="./monument.html">
+                <img src="./images (1)/logo.png" width="44" height="44">
+                The Historical Monuments
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Gallery</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./North1.html">North</a></li>
+                            <li><a class="dropdown-item" href="./South1.html">South</a></li>
+                            <li><a class="dropdown-item" href="./east.html">East</a></li>
+                            <li><a class="dropdown-item" href="./west (1).html">West</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#travel">Travel/Advertise</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#feedback">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./sitemap.html">Site Map</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero-section mt-5">
+        <h1>West Monuments</h1>
+        <p>Explore the architectural grandeur and historic legacy of Western civilization.</p>
+    </section>
+    <main class="container py-4">
+        <div id="redfort" class="row featurette featurette-background">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">Eiffel Tower<span class="text-body-secondary">Paris</span>
+                </h2>
+                <p>
+                    The Eiffel Tower, one of the most iconic landmarks in the world, was built for the 1889 Exposition
+                    Universelle (World's Fair) held in Paris to celebrate the 100th anniversary of the French
+                    Revolution. Designed by engineer Gustave Eiffel and his company, the tower was initially met with
+                    strong criticism from many artists and intellectuals who called it an eyesore. Despite this, it was
+                    completed in just over two years, standing at 300 meters (984 feet) tall at the time, making it the
+                    tallest man-made structure in the world until the Chrysler Building in New York surpassed it in
+                    1930. Originally intended to be dismantled after 20 years, the Eiffel Tower was saved due to its
+                    value as a radio transmission tower. Over time, public opinion shifted, and the tower became a
+                    beloved symbol of Paris and a masterpiece of engineering.
+                </p>
+            </div>
+            <div class="col-md-5">
+                <img src="./image2/eiffel tower.jpg" alt="Red Fort" class="img-fluid mx-auto d-block">
+            </div>
+        </div>
+        <hr class="featurette-divider">
+        <div id="goldentemple" class="row featurette featurette-background">
+            <div class="col-md-7 order-md-2">
+                <h2 class="featurette-heading fw-normal lh-1">Statue of Liberty <span
+                        class="text-body-secondary">New York</span>
+                </h2>
+                <p>
+                    The Statue of Liberty, one of the most enduring symbols of freedom and democracy,
+                        was a gift from France to the United States in 1886 to celebrate the centennial of American
+                        independence and to honor the lasting friendship between the two nations. Designed by French
+                        sculptor Frédéric Auguste Bartholdi, with the internal structure engineered by Gustave Eiffel
+                        (who also designed the Eiffel Tower), the statue was built in France, disassembled, and shipped
+                        to New York in crates. It was reassembled on Liberty Island in New York Harbor, where it was
+                        officially unveiled on October 28, 1886. Standing at 305 feet (93 meters) from the ground to the
+                        tip of the torch, the statue represents Libertas, the Roman goddess of liberty, holding a torch
+                        in one hand and a tablet inscribed with the date of American independence (July 4, 1776) in the
+                        other.       </p>
+            </div>
+            <div class="col-md-5">
+                <img src="./image2/Statue-of-Liberty-2.webp" alt="Golden Temple" class="img-fluid mx-auto d-block">
+            </div>
+        </div>
+        <hr class="featurette-divider">
+        <div id="qutubminar" class="row featurette featurette-background">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">Colosseum <span class="text-body-secondary">Rome</span>
+                </h2>
+                <p>The Colosseum, also known as the Flavian Amphitheatre, is an iconic symbol of
+                        ancient Rome and one of the greatest architectural and engineering feats of the Roman Empire.
+                        Construction began in AD 72 under Emperor Vespasian and was completed in AD 80 by his son Titus.
+                        This massive amphitheater could hold between 50,000 to 80,000 spectators and was primarily used
+                        for gladiatorial contests, public spectacles, animal hunts, and dramas based on classical
+                        mythology. Its elliptical design and sophisticated system of vaults and corridors allowed for
+                        efficient crowd control and spectacular staging of events.</p>
+            </div>
+            <div class="col-md-5">
+                <img src="./image2/coloseum,rome.jpg" alt="Qutub Minar" class="img-fluid mx-auto d-block">
+            </div>
+        </div>
+        <hr class="featurette-divider">
+        <div id="Jantar Mantar" class="row featurette featurette-background">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">Acropolis of Athens <span
+                        class="text-body-secondary">Greece</span></h2>
+                <p>The Acropolis of Athens is an ancient citadel perched on a rocky hill above the city
+                        of Athens, Greece. It reached its peak during the 5th century BCE under the leadership of
+                        Pericles. During this golden age, the Acropolis was transformed into a magnificent complex of
+                        temples and buildings dedicated to the goddess Athena. The most famous structure, the Parthenon,
+                        exemplifies ancient Greek architectural brilliance and artistic achievement. The Acropolis
+                        served as a religious center and a symbol of Athenian power, culture, and democracy.
+                </p>
+            </div>
+            <div class="col-md-5">
+                <img src="./image2/Acropolis of Athens.jfif" alt="Taj Mahal" class="img-fluid mx-auto d-block">
+            </div>
+        </div>
+        <hr class="featurette-divider">
+        <div id="fatehpursikri" class="row featurette featurette-background">
+            <div class="col-md-7 order-md-2">
+                <h2 class="featurette-heading fw-normal lh-1">Stonehenge <span class="text-body-secondary">Salisbury</span></h2>
+                <p> Stonehenge is a prehistoric monument located in Wiltshire, England, and is one of
+                        the most famous and mysterious archaeological sites in the world. It was constructed in several
+                        stages between 3000 BCE and 2000 BCE. The site consists of a circular arrangement of massive
+                        standing stones, some weighing up to 25 tons, arranged in a precise astronomical alignment. Its
+                        purpose remains debated, but it is believed to have served as a ceremonial or religious site.
+                        Over the centuries, it has fascinated historians, archaeologists, and visitors alike,
+                        symbolizing ancient human ingenuity and spirituality. </p>
+            </div>
+            <div class="col-md-5">
+                <img src="./image2/stonehenge.jpg" alt="Fatehpur Sikri" class="img-fluid mx-auto d-block">
+            </div>
+        </div>
+    </main>
+
+    <a href="./images (1)/west pdf.pdf" download class="download-btn">Download as PDF</a>
+    <div class="text-center py-2" style="background:#f8e4b2; font-size:15px;">
+        <a href="#" style="color:#000; text-decoration:none; font-weight:500;">
+            ↑ Back to Top
+        </a>
+    </div>
+
+    <footer id="contact" style="background: linear-gradient(90deg, #f0d8a1, #e3c672); padding:40px 20px; color:#000;">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h4 style="font-family:'Playfair Display',serif;">The Historical Monumental</h4>
+                    <p>Celebrating and preserving world heritage — stories and photos from travelers worldwide.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled mt-2">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./gallery.html">Gallery</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./index.html#travel">Travel</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-center">
+                    <h6 class="mb-3">Follow Us</h6>
+                    <div class="social-icons d-flex justify-content-center gap-3">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4" style="font-size:14px;">
+                © <span id="year"></span>The Historical Monumental. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
